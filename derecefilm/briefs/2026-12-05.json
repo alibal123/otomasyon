@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-05",
+  "kind": "list",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "Tema: romantik filmleri. Aşağıdaki 5 filmle bir liste gönderisi hazırla.\nFilmler: [{\"id\": 8488, \"title\": \"Aşk Doktoru\", \"year\": \"2005\", \"overview\": \"Kısaca Hitch olarak bilinen Alex Hitchens, New York'ta yaşayan ünlü bir \\\"aşk doktoru\\\"dur. Eşsiz \\\"reçeteleriyle\\\" sayısız erkeğe yardımcı olmuştur. Onun sayesinde bir çok erkek hayallerinin kadınının gönlünü fethetmiştir. Bir gün, Allegra Cole isimli güzel yıldıza kafayı takmış olan silik muhasebeci Albert ondan yardım ister. Hitch ilk defa zorlanır.Yolu, Allegra'nın peşinde olan güzel ve zeki dedikodu gazetesi yazarı Sara Melas ile kesiştiğinde ise ilk defa aşık olur. Oysa Sara'nın niyeti Hitch'in maskesini düşürmektir.Aşk Doktoru, Will Smith, Eva Mendes gibi isimleri romantik komedide birleştiren bir yapım. ABD'de vizyona girer girmez gişe rekorları kırarak kendi türünden filmlerde görülmemiş bir başarıya imza attı; söylemesi bizden.\", \"genres\": [\"Komedi\", \"Dram\", \"Romantik\"], \"vote\": 6.6}, {\"id\": 50620, \"title\": \"Alacakaranlık Efsanesi: Şafak Vakti Bölüm 2\", \"year\": \"2012\", \"overview\": \"Bella, yeni yaşamına ayak basmasıyla kendini hiç olmadığı kadar güçlü, ve kendine güvenli hissetmeye başlar. Kızı ve kocasıyla mükemmel bir hayatın eşiğindedir. Ancak Voulturi, ailenin peşini bıraklmaz. Küçük kızları Renesmee'nin sonradan dönüştürülmüş bir vampir çocuk olduğunu düşünmektedirler ancak Bella ve Renesmee, o kadar güçlüdürler ki kimse onların karşısında duramayacaktır.\", \"genres\": [\"Fantastik\", \"Dram\", \"Romantik\"], \"vote\": 6.4}, {\"id\": 543540, \"title\": \"The Perfect Date\", \"year\": \"2019\", \"overview\": \"Üniversite için para kazanmak isteyen bir liseli, sahte sevgili olarak hizmet sunduğu bir uygulamayı piyasaya sürer. Ama gerçek duygular ortaya çıkınca işler karışır.\", \"genres\": [\"Romantik\", \"Komedi\"], \"vote\": 6.4}, {\"id\": 8874, \"title\": \"En İyi Arkadaşım Evleniyor\", \"year\": \"1997\", \"overview\": \"Julianne Potter ve Michael, eğer uzun süre kimseyle evlenemezlerse birbirleriyle evleneceklerine dair bir anlaşma yaparlar. Ancak Michael, Kimberly ile evlenmeye karar verince onu kıskanan ve aslında ona içten içe aşık olan Julianne, bu evlilik planını bozmak için işe koyulur. Evliliğe sadece 4 gün kalmıştır ve Julianne, onları ayırmak için elinden gelen herşeyi yapacaktır.\", \"genres\": [\"Komedi\", \"Romantik\"], \"vote\": 6.6}, {\"id\": 9870, \"title\": \"Aşkzede\", \"year\": \"2008\", \"overview\": \"Müzisyen Peter, altı yılını televizyon yıldızı kız arkadaşı Sarah Marshall'ı idol haline getirmekle geçirmiştir. Sarah'ın attığı her adımda yanında olmaya çalışır. O, Sarah'ın hem sevgilisi hem de asistanıdır. Ancak Sarah tarafından \\\"o gruptaki\\\" \\\"o adam\\\" için aniden terk edilmesiyle birlikte kendisini yapayalnız bulur. Peter kendine gelebilmek için Hawaii'ye tatile gittiğinde hayatının en büyük kabusuyla karşı karşıya kalır. Eski sevgilisi ve erkek arkadaşı Aldous da aynı tatil köyünde kalmaktadır.\", \"genres\": [\"Komedi\", \"Romantik\", \"Dram\"], \"vote\": 6.5}]\nJSON: {\"baslik\":\"<=55 karakter, sayı içeren çarpıcı liste başlığı\",\"filmler\":[{\"id\":int,\"neden\":\"<=85 karakter\"}],\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 8488,
+      "title": "Aşk Doktoru",
+      "original_title": "Hitch",
+      "year": "2005",
+      "release_date": "2005-02-11",
+      "overview": "Kısaca Hitch olarak bilinen Alex Hitchens, New York'ta yaşayan ünlü bir \"aşk doktoru\"dur. Eşsiz \"reçeteleriyle\" sayısız erkeğe yardımcı olmuştur. Onun sayesinde bir çok erkek hayallerinin kadınının gönlünü fethetmiştir. Bir gün, Allegra Cole isimli güzel yıldıza kafayı takmış olan silik muhasebeci Albert ondan yardım ister. Hitch ilk defa zorlanır.Yolu, Allegra'nın peşinde olan güzel ve zeki dedikodu gazetesi yazarı Sara Melas ile kesiştiğinde ise ilk defa aşık olur. Oysa Sara'nın niyeti Hitch'in maskesini düşürmektir.Aşk Doktoru, Will Smith, Eva Mendes gibi isimleri romantik komedide birleştiren bir yapım. ABD'de vizyona girer girmez gişe rekorları kırarak kendi türünden filmlerde görülmemiş bir başarıya imza attı; söylemesi bizden.",
+      "tagline": "Aşk Doktoru",
+      "runtime": 118,
+      "vote": 6.6,
+      "genres": [
+        "Komedi",
+        "Dram",
+        "Romantik"
+      ],
+      "director": "Andy Tennant",
+      "cast": [
+        "Will Smith",
+        "Eva Mendes",
+        "Kevin James",
+        "Amber Valletta",
+        "Julie Ann Emery"
+      ],
+      "poster_path": "/qMgNyFrdL4cSJm5nwHqh58qLIoQ.jpg"
+    },
+    {
+      "id": 50620,
+      "title": "Alacakaranlık Efsanesi: Şafak Vakti Bölüm 2",
+      "original_title": "The Twilight Saga: Breaking Dawn - Part 2",
+      "year": "2012",
+      "release_date": "2012-11-13",
+      "overview": "Bella, yeni yaşamına ayak basmasıyla kendini hiç olmadığı kadar güçlü, ve kendine güvenli hissetmeye başlar. Kızı ve kocasıyla mükemmel bir hayatın eşiğindedir. Ancak Voulturi, ailenin peşini bıraklmaz. Küçük kızları Renesmee'nin sonradan dönüştürülmüş bir vampir çocuk olduğunu düşünmektedirler ancak Bella ve Renesmee, o kadar güçlüdürler ki kimse onların karşısında duramayacaktır.",
+      "tagline": "Sonsuza kadar yaşayacak destansı final.",
+      "runtime": 115,
+      "vote": 6.4,
+      "genres": [
+        "Fantastik",
+        "Dram",
+        "Romantik"
+      ],
+      "director": "Bill Condon",
+      "cast": [
+        "Kristen Stewart",
+        "Robert Pattinson",
+        "Taylor Lautner",
+        "Peter Facinelli",
+        "Elizabeth Reaser"
+      ],
+      "poster_path": "/ambWSZ3tuquTJn5VhBHw2CqPwtE.jpg"
+    },
+    {
+      "id": 543540,
+      "title": "The Perfect Date",
+      "original_title": "The Perfect Date",
+      "year": "2019",
+      "release_date": "2019-04-12",
+      "overview": "Üniversite için para kazanmak isteyen bir liseli, sahte sevgili olarak hizmet sunduğu bir uygulamayı piyasaya sürer. Ama gerçek duygular ortaya çıkınca işler karışır.",
+      "tagline": "",
+      "runtime": 89,
+      "vote": 6.4,
+      "genres": [
+        "Romantik",
+        "Komedi"
+      ],
+      "director": "Chris Nelson",
+      "cast": [
+        "Noah Centineo",
+        "Laura Marano",
+        "Odiseas Georgiadis",
+        "Camila Mendes",
+        "Matt Walsh"
+      ],
+      "poster_path": "/rrAYdezO3h1mjdYTaQyTXoj8IZ4.jpg"
+    },
+    {
+      "id": 8874,
+      "title": "En İyi Arkadaşım Evleniyor",
+      "original_title": "My Best Friend's Wedding",
+      "year": "1997",
+      "release_date": "1997-06-19",
+      "overview": "Julianne Potter ve Michael, eğer uzun süre kimseyle evlenemezlerse birbirleriyle evleneceklerine dair bir anlaşma yaparlar. Ancak Michael, Kimberly ile evlenmeye karar verince onu kıskanan ve aslında ona içten içe aşık olan Julianne, bu evlilik planını bozmak için işe koyulur. Evliliğe sadece 4 gün kalmıştır ve Julianne, onları ayırmak için elinden gelen herşeyi yapacaktır.",
+      "tagline": "",
+      "runtime": 105,
+      "vote": 6.6,
+      "genres": [
+        "Komedi",
+        "Romantik"
+      ],
+      "director": "P.J. Hogan",
+      "cast": [
+        "Julia Roberts",
+        "Dermot Mulroney",
+        "Cameron Diaz",
+        "Rupert Everett",
+        "Philip Bosco"
+      ],
+      "poster_path": "/sQ6o8kFJdhIvHLZ7rwsW45w7HOW.jpg"
+    },
+    {
+      "id": 9870,
+      "title": "Aşkzede",
+      "original_title": "Forgetting Sarah Marshall",
+      "year": "2008",
+      "release_date": "2008-04-17",
+      "overview": "Müzisyen Peter, altı yılını televizyon yıldızı kız arkadaşı Sarah Marshall'ı idol haline getirmekle geçirmiştir. Sarah'ın attığı her adımda yanında olmaya çalışır. O, Sarah'ın hem sevgilisi hem de asistanıdır. Ancak Sarah tarafından \"o gruptaki\" \"o adam\" için aniden terk edilmesiyle birlikte kendisini yapayalnız bulur. Peter kendine gelebilmek için Hawaii'ye tatile gittiğinde hayatının en büyük kabusuyla karşı karşıya kalır. Eski sevgilisi ve erkek arkadaşı Aldous da aynı tatil köyünde kalmaktadır.",
+      "tagline": "Terk edilmek ve bunu adam gibi kabullenmek üzerine bir komedi.",
+      "runtime": 111,
+      "vote": 6.5,
+      "genres": [
+        "Komedi",
+        "Romantik",
+        "Dram"
+      ],
+      "director": "Nicholas Stoller",
+      "cast": [
+        "Jason Segel",
+        "Kristen Bell",
+        "Mila Kunis",
+        "Russell Brand",
+        "Bill Hader"
+      ],
+      "poster_path": "/kQ023ssgi7QppR0464R1i7vFTKv.jpg"
+    }
+  ]
+}

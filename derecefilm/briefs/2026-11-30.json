@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-30",
+  "kind": "list",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "Tema: gizem filmleri. Aşağıdaki 5 filmle bir liste gönderisi hazırla.\nFilmler: [{\"id\": 8054, \"title\": \"Dr. Parnassus\", \"year\": \"2009\", \"overview\": \"İnsanların düş gücünü etkileme yeteneğine sahip olan Dr. Parnassus karanlık bir sır ile lânetlenmiştir. Müzmin bir kumarbaz olan Parnassus, şeytan Bay Nick ile binlerce yıl önce bir iddiaya girer ve ölümsüzlüğü kazanır. Yüzyıllar sonra, tek gerçek aşkıyla karşılaşınca Dr. Parnassus şeytanla bir başka anlaşma yapar, kızının 16 yaşına ulaştığı gün Bay Nick’in mülkiyetine geçmesi şartıyla, ölümsüzlük karşılığında gençliğe ulaşır. Dr. Parnassus kızını yaklaşmakta olan kaderinden kurtarmak ister.\", \"genres\": [\"Macera\", \"Fantastik\", \"Gizem\"], \"vote\": 6.4}, {\"id\": 6947, \"title\": \"Köy\", \"year\": \"2004\", \"overview\": \"Mutlu ve huzurlu görünen bir kasaba, aslında onu çevreleyen ormanın verdiği dehşeti yaşamaktadır. Ormanda, tam olarak ne olduklarını bilemeseler de onlara korku dolu bir yaşantı sürdüren yaratıklar vardır. Bu yaratıklar ve kasabalılar arasında garip bir tür anlaşma vardır, kasabalılar ormandan uzak durdukça yaratıklar da kasabaya bulaşmamaktadır.Ancak bir gün, meraklı Lucius Hunt, ormanı keşfetmeye karar verir. Bu hareketi, taraflar arasındaki gizemli anlaşmayı bozacak ve yaratıkların kasabaya gelmesine sebep olacaktır.6. His, Ölümsüz ve İşaretler ile gerilim ve fantastik öğeleri başarıyla birleştirerek büyük beğeni toplayan yönetmen M. Night Shyamalan, Village ile de hem türün meraklılarını, hem de kendi takipçilerini oldukça heyecanlı bir bekleyişe soktu.\", \"genres\": [\"Dram\", \"Gizem\", \"Gerilim\"], \"vote\": 6.5}, {\"id\": 395992, \"title\": \"Hayat\", \"year\": \"2017\", \"overview\": \"Uluslararası uzay istasyonunda görevli altı kişi, insanlık tarihinde çığır açacak bir keşfin eşiğindedir. Görevli ekip, Mars'ta hayat olduğuna dair ipuçları bulur ve araştırmalarını ilerlettikçe beklenmedik sonuçlarla karşılaşır. Buldukları yaşam formu kimsenin tahmin edemeyeceği kadar zeki ve tehlikelidir.\", \"genres\": [\"Korku\", \"Bilim-Kurgu\", \"Gizem\"], \"vote\": 6.5}, {\"id\": 401981, \"title\": \"Kızıl Serçe\", \"year\": \"2018\", \"overview\": \"Hayatta annesinden ve baleden başka tutkusu olmayan Dominika, geçirdiği bir kaza sonucu baleye veda etmek zorunda kalmıştır. Gelecek planları bir anda tuzla buz olan genç kadın, onun gibi üstün yetenekli gençlere bedenlerini ve zihinlerini bir silah olarak kullanmayı öğreten Rus gizli istihbarat örgütü Serçe Okulu'na katılır. Zorlu ve sadistik bir eğitimden geçen genç kadın, programın şimdiye kadarki en tehlikeli öğrencisi olur. Dominika şimdi sahip olduğu güçle geçmişiyle yüzleşmeli ve sevdiği herkesin hayatı tehlikedeyken, Dominika'nın güvenebileceği tek kişi olduğunu söyleyen Amerikalı CIA ajanı Nathaniel Nash ile uzlaşma sağlamalıdır.\", \"genres\": [\"Gerilim\", \"Gizem\"], \"vote\": 6.5}, {\"id\": 622, \"title\": \"Dokuzuncu Kapı\", \"year\": \"1999\", \"overview\": \"Dean Corso, zengin koleksiyoncular için eski ve çok değerli kitapları araştıran ve bulan bir araştırmacıdır. Yaptığı görev kültürel birikim, hüner ve çelik gibi sinirler gerektirmektedir. Corso, ünlü bir kitapsever olan Boris Balkan için Satanik ayinleri anlatan bir seri kitabın sonuncusunun peşine düşer. Rivayete göre bu kitap Karanlıklar Krallığının dokuz kapısını açacak bir el yazmasıdır. Geri kalan iki kopyası Avrupa’dadır. NewYork’tan Toledo’ya, Portekiz’den Paris’e giden yollarda Corso labirent gibi tuzaklarla, vahşi ve gizemli ölümlerle karşılaşır.  Kendisini koruyan güçler yardımı ile kendisinden çok daha güçlü bir varlığa karşı adım adım yaklaşmaktadır. Zamanla asıl görevinin bir kitabı bulmaktan çok daha farklı olduğunu anlar.\", \"genres\": [\"Gizem\", \"Gerilim\", \"Korku\"], \"vote\": 6.5}]\nJSON: {\"baslik\":\"<=55 karakter, sayı içeren çarpıcı liste başlığı\",\"filmler\":[{\"id\":int,\"neden\":\"<=85 karakter\"}],\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 8054,
+      "title": "Dr. Parnassus",
+      "original_title": "The Imaginarium of Doctor Parnassus",
+      "year": "2009",
+      "release_date": "2009-10-01",
+      "overview": "İnsanların düş gücünü etkileme yeteneğine sahip olan Dr. Parnassus karanlık bir sır ile lânetlenmiştir. Müzmin bir kumarbaz olan Parnassus, şeytan Bay Nick ile binlerce yıl önce bir iddiaya girer ve ölümsüzlüğü kazanır. Yüzyıllar sonra, tek gerçek aşkıyla karşılaşınca Dr. Parnassus şeytanla bir başka anlaşma yapar, kızının 16 yaşına ulaştığı gün Bay Nick’in mülkiyetine geçmesi şartıyla, ölümsüzlük karşılığında gençliğe ulaşır. Dr. Parnassus kızını yaklaşmakta olan kaderinden kurtarmak ister.",
+      "tagline": "",
+      "runtime": 123,
+      "vote": 6.4,
+      "genres": [
+        "Macera",
+        "Fantastik",
+        "Gizem"
+      ],
+      "director": "Terry Gilliam",
+      "cast": [
+        "Christopher Plummer",
+        "Lily Cole",
+        "Heath Ledger",
+        "Andrew Garfield",
+        "Verne Troyer"
+      ],
+      "poster_path": "/DtrqQHa0wT9AWrk2WA9beROJJx.jpg"
+    },
+    {
+      "id": 6947,
+      "title": "Köy",
+      "original_title": "The Village",
+      "year": "2004",
+      "release_date": "2004-07-30",
+      "overview": "Mutlu ve huzurlu görünen bir kasaba, aslında onu çevreleyen ormanın verdiği dehşeti yaşamaktadır. Ormanda, tam olarak ne olduklarını bilemeseler de onlara korku dolu bir yaşantı sürdüren yaratıklar vardır. Bu yaratıklar ve kasabalılar arasında garip bir tür anlaşma vardır, kasabalılar ormandan uzak durdukça yaratıklar da kasabaya bulaşmamaktadır.Ancak bir gün, meraklı Lucius Hunt, ormanı keşfetmeye karar verir. Bu hareketi, taraflar arasındaki gizemli anlaşmayı bozacak ve yaratıkların kasabaya gelmesine sebep olacaktır.6. His, Ölümsüz ve İşaretler ile gerilim ve fantastik öğeleri başarıyla birleştirerek büyük beğeni toplayan yönetmen M. Night Shyamalan, Village ile de hem türün meraklılarını, hem de kendi takipçilerini oldukça heyecanlı bir bekleyişe soktu.",
+      "tagline": "Geri dönüş yok.",
+      "runtime": 108,
+      "vote": 6.5,
+      "genres": [
+        "Dram",
+        "Gizem",
+        "Gerilim"
+      ],
+      "director": "M. Night Shyamalan",
+      "cast": [
+        "Bryce Dallas Howard",
+        "Joaquin Phoenix",
+        "Adrien Brody",
+        "William Hurt",
+        "Sigourney Weaver"
+      ],
+      "poster_path": "/mMgn0EC9nyFk6dJDuoMyVGDPN3n.jpg"
+    },
+    {
+      "id": 395992,
+      "title": "Hayat",
+      "original_title": "Life",
+      "year": "2017",
+      "release_date": "2017-03-22",
+      "overview": "Uluslararası uzay istasyonunda görevli altı kişi, insanlık tarihinde çığır açacak bir keşfin eşiğindedir. Görevli ekip, Mars'ta hayat olduğuna dair ipuçları bulur ve araştırmalarını ilerlettikçe beklenmedik sonuçlarla karşılaşır. Buldukları yaşam formu kimsenin tahmin edemeyeceği kadar zeki ve tehlikelidir.",
+      "tagline": "",
+      "runtime": 104,
+      "vote": 6.5,
+      "genres": [
+        "Korku",
+        "Bilim-Kurgu",
+        "Gizem"
+      ],
+      "director": "Daniel Espinosa",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Ryan Reynolds",
+        "Rebecca Ferguson",
+        "Hiroyuki Sanada",
+        "Olga Dıhoviçnaya"
+      ],
+      "poster_path": "/4lODrsyMdkqmxHh9o5g1xTfpFzX.jpg"
+    },
+    {
+      "id": 401981,
+      "title": "Kızıl Serçe",
+      "original_title": "Red Sparrow",
+      "year": "2018",
+      "release_date": "2018-02-28",
+      "overview": "Hayatta annesinden ve baleden başka tutkusu olmayan Dominika, geçirdiği bir kaza sonucu baleye veda etmek zorunda kalmıştır. Gelecek planları bir anda tuzla buz olan genç kadın, onun gibi üstün yetenekli gençlere bedenlerini ve zihinlerini bir silah olarak kullanmayı öğreten Rus gizli istihbarat örgütü Serçe Okulu'na katılır. Zorlu ve sadistik bir eğitimden geçen genç kadın, programın şimdiye kadarki en tehlikeli öğrencisi olur. Dominika şimdi sahip olduğu güçle geçmişiyle yüzleşmeli ve sevdiği herkesin hayatı tehlikedeyken, Dominika'nın güvenebileceği tek kişi olduğunu söyleyen Amerikalı CIA ajanı Nathaniel Nash ile uzlaşma sağlamalıdır.",
+      "tagline": "Kontrolü Ele Geçir",
+      "runtime": 140,
+      "vote": 6.5,
+      "genres": [
+        "Gerilim",
+        "Gizem"
+      ],
+      "director": "Francis Lawrence",
+      "cast": [
+        "Jennifer Lawrence",
+        "Joel Edgerton",
+        "Matthias Schoenaerts",
+        "Charlotte Rampling",
+        "Jeremy Irons"
+      ],
+      "poster_path": "/oyfcYuZvoYdk0hsbffKmzeX3soH.jpg"
+    },
+    {
+      "id": 622,
+      "title": "Dokuzuncu Kapı",
+      "original_title": "The Ninth Gate",
+      "year": "1999",
+      "release_date": "1999-08-25",
+      "overview": "Dean Corso, zengin koleksiyoncular için eski ve çok değerli kitapları araştıran ve bulan bir araştırmacıdır. Yaptığı görev kültürel birikim, hüner ve çelik gibi sinirler gerektirmektedir. Corso, ünlü bir kitapsever olan Boris Balkan için Satanik ayinleri anlatan bir seri kitabın sonuncusunun peşine düşer. Rivayete göre bu kitap Karanlıklar Krallığının dokuz kapısını açacak bir el yazmasıdır. Geri kalan iki kopyası Avrupa’dadır. NewYork’tan Toledo’ya, Portekiz’den Paris’e giden yollarda Corso labirent gibi tuzaklarla, vahşi ve gizemli ölümlerle karşılaşır.  Kendisini koruyan güçler yardımı ile kendisinden çok daha güçlü bir varlığa karşı adım adım yaklaşmaktadır. Zamanla asıl görevinin bir kitabı bulmaktan çok daha farklı olduğunu anlar.",
+      "tagline": "Şeytanı aramaktan daha ürpertici olan tek şey onu bulmaktır.",
+      "runtime": 133,
+      "vote": 6.5,
+      "genres": [
+        "Gizem",
+        "Gerilim",
+        "Korku"
+      ],
+      "director": "Roman Polanski",
+      "cast": [
+        "Johnny Depp",
+        "Frank Langella",
+        "Lena Olin",
+        "Emmanuelle Seigner",
+        "Barbara Jefford"
+      ],
+      "poster_path": "/7xQoELSBwQZiIHWK62Bl3xScSPs.jpg"
+    }
+  ]
+}

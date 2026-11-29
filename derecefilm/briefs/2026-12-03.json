@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-03",
+  "kind": "quiz",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {
+    "secenekler": [
+      "Top Gun: Maverick",
+      "Taksi Şoförü",
+      "Tutsak"
+    ],
+    "dogru_index": 2
+  },
+  "istek": "Quiz hazırla. Doğru cevap filmi: {\"title\": \"Tutsak\", \"year\": \"2013\", \"overview\": \"Altı yaşındaki kızı kaçırıldıktan sonra, soruşturmayı yürüten dedektife olan inancını kaybeden çaresiz bir baba adaleti kendi elleriyle aramaya karar verir; arayış saplantıya ve ahlaki tavizlere dönüştükçe bu durum her iki adamı da kaçınılmaz bir çatışmaya doğru sürükler.\", \"tagline\": \"Gizli bir gerçek. Umutsuz bir arayış.\", \"director\": \"Deni Vilenüv\", \"cast\": [\"Hugh Jackman\", \"Jake Gyllenhaal\", \"Viola Davis\", \"Maria Bello\", \"Terrence Howard\"], \"genres\": [\"Dram\", \"Gerilim\", \"Suç\"]}\nSeçenekler (sıra sabit, kodla belirlendi): [\"Top Gun: Maverick\", \"Taksi Şoförü\", \"Tutsak\"]\nSoru, doğru filmi konusundan/oyuncularından/yönetmeninden ima etsin ama ASLA doğru filmin adını yazmasın (ne soruda ne açıklamada ne gönderi metninde cevap açığa çıkmasın).\nJSON: {\"soru\":\"<=150 karakter\",\"aciklama\":\"<=230 karakter, yalnızca verilen verilerle neden doğru\",\"gonderi\":\"<=500 karakter, cevabı yorumlarda tahmin etmeye davet et, cevabı SÖYLEME\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 146233,
+      "title": "Tutsak",
+      "original_title": "Prisoners",
+      "year": "2013",
+      "release_date": "2013-09-19",
+      "overview": "Altı yaşındaki kızı kaçırıldıktan sonra, soruşturmayı yürüten dedektife olan inancını kaybeden çaresiz bir baba adaleti kendi elleriyle aramaya karar verir; arayış saplantıya ve ahlaki tavizlere dönüştükçe bu durum her iki adamı da kaçınılmaz bir çatışmaya doğru sürükler.",
+      "tagline": "Gizli bir gerçek. Umutsuz bir arayış.",
+      "runtime": 153,
+      "vote": 8.1,
+      "genres": [
+        "Dram",
+        "Gerilim",
+        "Suç"
+      ],
+      "director": "Deni Vilenüv",
+      "cast": [
+        "Hugh Jackman",
+        "Jake Gyllenhaal",
+        "Viola Davis",
+        "Maria Bello",
+        "Terrence Howard"
+      ],
+      "poster_path": "/eAFaMmceNmX4OZbmmzWQY4n9yIw.jpg"
+    },
+    {
+      "id": 361743,
+      "title": "Top Gun: Maverick",
+      "original_title": "Top Gun: Maverick",
+      "year": "2022",
+      "release_date": "2022-05-21",
+      "overview": "Donanmanın en iyi pilotlarından biri olan Pete “Maverick” Mitchell, 30 yıllık hizmetten sonra ait olduğu yerde, cesur bir test pilotu olarak sınırları zorlar ve kendisini yere bağlayacak olan terfiden kaçar. Kendisini Top Gun mezunlarından oluşan bir müfrezeyi o güne kadar hiçbir pilotun görmediği özel bir görev için eğitirken bulur. Belirsiz bir gelecekle ve geçmişinden gelen anılarla karşı karşıya kalan Maverick, en büyük korkularıyla yüzleşmek ve büyük bir fedakarlık yapmasını gerektiren bir göreve gitmek zorunda kalır.",
+      "tagline": "İhtiyacını hisset... Hız ihtiyacı.",
+      "runtime": 131,
+      "vote": 8.2,
+      "genres": [
+        "Aksiyon",
+        "Dram"
+      ],
+      "director": "Joseph Kosinski",
+      "cast": [
+        "Tom Cruise",
+        "Miles Teller",
+        "Jennifer Connelly",
+        "Beşir Selahaddin",
+        "Jon Hamm"
+      ],
+      "poster_path": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg"
+    },
+    {
+      "id": 103,
+      "title": "Taksi Şoförü",
+      "original_title": "Taxi Driver",
+      "year": "1976",
+      "release_date": "1976-02-09",
+      "overview": "Hem Martin Scorsese’nin hem de Robert De Niro’nun filmografilerindeki belki de bu en çarpıcı filmde, 70’lerin Manhattan gecelerinde taksicilik yapan Vietnam gazisi Travis’le birlikte sokaklardayız.Hikaye boyunca etrafındaki hayatla ve yolunun kesişeceği \"toplumun pisliğiyle\" (bir çocuk fahişe, güzel bir sarışın, başkan adayı bir senatör, gözü dönmüş bir kadın satıcısı) bir türlü iletişim kuramayacak olan Travis, en nihayetinde ipleri eline alacaktır. Üstelik gündüzleri izlemeye gittiği belden aşağı filmlerdeki \"vahşi\" bir stilde...Sadece eşsiz senaryosu ve oyunculuklarıyla değil, sıradışı sinematografisiyle de tüm zamanların en etkili filmlerinden biri...",
+      "tagline": "",
+      "runtime": 114,
+      "vote": 8.1,
+      "genres": [
+        "Suç",
+        "Dram"
+      ],
+      "director": "Martin Scorsese",
+      "cast": [
+        "Robert De Niro",
+        "Jodie Foster",
+        "Cybill Shepherd",
+        "Harvey Keitel",
+        "Peter Boyle"
+      ],
+      "poster_path": "/pnPFEAOr8Spf1eQC8Cy5nLZWxuz.jpg"
+    }
+  ],
+  "dogru_film": {
+    "id": 146233,
+    "title": "Tutsak",
+    "original_title": "Prisoners",
+    "year": "2013",
+    "release_date": "2013-09-19",
+    "overview": "Altı yaşındaki kızı kaçırıldıktan sonra, soruşturmayı yürüten dedektife olan inancını kaybeden çaresiz bir baba adaleti kendi elleriyle aramaya karar verir; arayış saplantıya ve ahlaki tavizlere dönüştükçe bu durum her iki adamı da kaçınılmaz bir çatışmaya doğru sürükler.",
+    "tagline": "Gizli bir gerçek. Umutsuz bir arayış.",
+    "runtime": 153,
+    "vote": 8.1,
+    "genres": [
+      "Dram",
+      "Gerilim",
+      "Suç"
+    ],
+    "director": "Deni Vilenüv",
+    "cast": [
+      "Hugh Jackman",
+      "Jake Gyllenhaal",
+      "Viola Davis",
+      "Maria Bello",
+      "Terrence Howard"
+    ],
+    "poster_path": "/eAFaMmceNmX4OZbmmzWQY4n9yIw.jpg"
+  }
+}

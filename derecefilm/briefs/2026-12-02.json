@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "kind": "doc",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "BELGESEL gönderisi hazırla. Film verisi: {\"title\": \"Kara Balık\", \"year\": \"2013\", \"overview\": \"Bir orkayı merkezine alan büyüleyici psikolojik gerilim filmi KARA BALIK, doğanın, sınırlarını zorlayan insanoğlundan nasıl intikam aldığını anlatıyor. Kara Balık, tutsaklığı sırasında birkaç kişiyi öldüren Tilikum isimli katil balinayı bizlerle tanıştırıyor. Yönetmen-yapımcı Gabriela Cowperthwaite, sarsıcı görüntüler ve duygusal röportajlarla bezeli filminde yaratığın sıra dışı doğasını, türüne tutsaklık sırasında nasıl zalimce davranıldığını, eğitmenlerin hayatlarını ve kayıplarını, milyarlarca dolarlık endüstrinin uyguladığı baskıları derliyor. Daha önce hiç görmediğiniz görüntüler ve çarpıcı söyleşilerle dolu yürek burkan hikâye, doğayla kurduğumuz ilişkiyi yeniden gözden geçirmemizi sağlarken, bu çok zeki ve aşırı derecede duygusal memelilerden ne kadar az şey öğrendiğimizi de gözler önüne seriyor.\", \"tagline\": \"Tutsak. Kimsesiz. Katil.\", \"genres\": [\"Belgesel\"], \"director\": \"Gabriela Cowperthwaite\", \"cast\": [\"Dean Gomersall\", \"Samantha Berg\", \"John Jett\", \"John Hargrove\", \"Carol Ray\"], \"runtime\": 83, \"vote\": 7.8}\nJSON: {\"slogan\":\"<=70 karakter tek cümle\",\"neden\":\"<=360 karakter, neden izlenmeli (spoilersiz)\",\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 158999,
+      "title": "Kara Balık",
+      "original_title": "Blackfish",
+      "year": "2013",
+      "release_date": "2013-06-07",
+      "overview": "Bir orkayı merkezine alan büyüleyici psikolojik gerilim filmi KARA BALIK, doğanın, sınırlarını zorlayan insanoğlundan nasıl intikam aldığını anlatıyor. Kara Balık, tutsaklığı sırasında birkaç kişiyi öldüren Tilikum isimli katil balinayı bizlerle tanıştırıyor. Yönetmen-yapımcı Gabriela Cowperthwaite, sarsıcı görüntüler ve duygusal röportajlarla bezeli filminde yaratığın sıra dışı doğasını, türüne tutsaklık sırasında nasıl zalimce davranıldığını, eğitmenlerin hayatlarını ve kayıplarını, milyarlarca dolarlık endüstrinin uyguladığı baskıları derliyor. Daha önce hiç görmediğiniz görüntüler ve çarpıcı söyleşilerle dolu yürek burkan hikâye, doğayla kurduğumuz ilişkiyi yeniden gözden geçirmemizi sağlarken, bu çok zeki ve aşırı derecede duygusal memelilerden ne kadar az şey öğrendiğimizi de gözler önüne seriyor.",
+      "tagline": "Tutsak. Kimsesiz. Katil.",
+      "runtime": 83,
+      "vote": 7.8,
+      "genres": [
+        "Belgesel"
+      ],
+      "director": "Gabriela Cowperthwaite",
+      "cast": [
+        "Dean Gomersall",
+        "Samantha Berg",
+        "John Jett",
+        "John Hargrove",
+        "Carol Ray"
+      ],
+      "poster_path": "/6cyfYwqcyJmB0dzukoHftvfl0Ra.jpg"
+    }
+  ]
+}

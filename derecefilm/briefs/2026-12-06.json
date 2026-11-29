@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "kind": "single",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "TEK FİLM gönderisi hazırla. Film verisi: {\"title\": \"Yaralı Yüz\", \"year\": \"1983\", \"overview\": \"Tony Montana isimli Kübalı suçlu, Miami'ye gelip uyuşturucu lordu Robert Loggia'nın emrinde çalışmaya başlar. Montana'nın hırsı ve öfkesi basamaklaı hızla tırmanıp büyük bir suç şebekesinin başı olmasını sağlar. Film, uyuşturucu dünyasının gizli kapılar ardında dönen çarklarından başlayarak suç dünyasını gözler önüne serer.\", \"tagline\": \"Dünya senin...\", \"genres\": [\"Aksiyon\", \"Suç\", \"Dram\"], \"director\": \"Brian De Palma\", \"cast\": [\"Al Pacino\", \"Steven Bauer\", \"Michelle Pfeiffer\", \"Mary Elizabeth Mastrantonio\", \"Robert Loggia\"], \"runtime\": 170, \"vote\": 8.2}\nJSON: {\"slogan\":\"<=70 karakter tek cümle\",\"neden\":\"<=360 karakter, neden izlenmeli (spoilersiz)\",\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 111,
+      "title": "Yaralı Yüz",
+      "original_title": "Scarface",
+      "year": "1983",
+      "release_date": "1983-12-09",
+      "overview": "Tony Montana isimli Kübalı suçlu, Miami'ye gelip uyuşturucu lordu Robert Loggia'nın emrinde çalışmaya başlar. Montana'nın hırsı ve öfkesi basamaklaı hızla tırmanıp büyük bir suç şebekesinin başı olmasını sağlar. Film, uyuşturucu dünyasının gizli kapılar ardında dönen çarklarından başlayarak suç dünyasını gözler önüne serer.",
+      "tagline": "Dünya senin...",
+      "runtime": 170,
+      "vote": 8.2,
+      "genres": [
+        "Aksiyon",
+        "Suç",
+        "Dram"
+      ],
+      "director": "Brian De Palma",
+      "cast": [
+        "Al Pacino",
+        "Steven Bauer",
+        "Michelle Pfeiffer",
+        "Mary Elizabeth Mastrantonio",
+        "Robert Loggia"
+      ],
+      "poster_path": "/9F7xtVA6cKGdjkVu2s33C09oZAP.jpg"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-04",
+  "kind": "radar",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "RADAR gönderisi: önümüzdeki haftalarda Türkiye'de vizyona girecek filmler. Veri: [{\"id\": 969681, \"title\": \"Örümcek-Adam: Yepyeni Bir Gün\", \"release_date\": \"2026-07-31\", \"overview\": \"Artık onu hatırlamayan bir dünyada tam zamanlı olarak Örümcek Adamlık yapmak ve eski arkadaşlarının hayatlarına o olmadan devam ettiklerini görmenin yarattığı baskı, Peter Parker'da kontrol edemeyeceği bir değişimi tetikler. Ancak bu değişim; şehre ve sevdiklerine yönelik olan yeni bir tehdidi, yani kimsenin göremediği güçlü bir düşmanı durdurabilecek tek şey de olabilir.\", \"genres\": [\"Bilim-Kurgu\", \"Aksiyon\", \"Macera\"], \"director\": \"Destin Daniel Cretton\"}, {\"id\": 693134, \"title\": \"Dune: Çöl Gezegeni - Bölüm İki\", \"release_date\": \"2024-03-01\", \"overview\": \"Paul, Harkonnen ailesinin saldırısından kurtulduktan sonra Fremenler ile birlikte yaşamaya başlar. Fremenler'in yardımı ile, Arrakis'in kontrolüne yeniden sahip olmak ve evrenin kaderini değiştirmek için mücadele eder. Fremenler, Paul'un liderliğinde Arrakis gezegenini özgürleştireceklerine ve galakside eşitlik ile adaleti sağlayacaklarına inanırlar.\", \"genres\": [\"Bilim-Kurgu\", \"Macera\"], \"director\": \"Deni Vilenüv\"}, {\"id\": 438631, \"title\": \"Dune: Çöl Gezegeni\", \"release_date\": \"2021-10-22\", \"overview\": \"Paul Atreides, kavrayışının ötesinde büyük bir kaderle dünyaya gelmiş zeki ve yetenekli bir gençtir. Paul, ailesinin ve halkının geleceğini güvence altına almak için evrendeki en tehlikeli gezegene gitmek zorunda kalır. İnsanlığın en büyük potansiyelini açığa çıkarma gücüne sahip, var olan en değerli maddenin tek kaynağı olan gezegenin üzerinde kötü niyetli güçler çatışmaya tutuşurken, yalnızca korkularını yenebilenler hayatta kalabilecektir.\", \"genres\": [\"Bilim-Kurgu\", \"Macera\"], \"director\": \"Deni Vilenüv\"}, {\"id\": 1401459, \"title\": \"Fjord\", \"release_date\": \"2027-01-15\", \"overview\": \"Norveç'te yaşayan göçmen bir Rumen ailesi, bir soruşturmaya tabi tutuluyor ve yerel yargı sisteminin incelemesiyle karşı karşıya kalıyor.\", \"genres\": [\"Dram\"], \"director\": \"Cristian Mungiu\"}]\nJSON: {\"baslik\":\"<=50 karakter\",\"filmler\":[{\"id\":int,\"not\":\"<=80 karakter, konuya dair spoilersiz not\"}],\"aciklama\":\"<=600 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 969681,
+      "title": "Örümcek-Adam: Yepyeni Bir Gün",
+      "original_title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "release_date": "2026-07-31",
+      "overview": "Artık onu hatırlamayan bir dünyada tam zamanlı olarak Örümcek Adamlık yapmak ve eski arkadaşlarının hayatlarına o olmadan devam ettiklerini görmenin yarattığı baskı, Peter Parker'da kontrol edemeyeceği bir değişimi tetikler. Ancak bu değişim; şehre ve sevdiklerine yönelik olan yeni bir tehdidi, yani kimsenin göremediği güçlü bir düşmanı durdurabilecek tek şey de olabilir.",
+      "tagline": "Yepyeni bir gün başlıyor.",
+      "runtime": 145,
+      "vote": 8.5,
+      "genres": [
+        "Bilim-Kurgu",
+        "Aksiyon",
+        "Macera"
+      ],
+      "director": "Destin Daniel Cretton",
+      "cast": [
+        "Tom Holland",
+        "Sadie Sink",
+        "Tramell Tillman",
+        "Zendaya",
+        "Jacob Batalon"
+      ],
+      "poster_path": "/9r8kzuHQ4m9vvoyJO3fVH5nj8yC.jpg"
+    },
+    {
+      "id": 693134,
+      "title": "Dune: Çöl Gezegeni - Bölüm İki",
+      "original_title": "Dune: Part Two",
+      "year": "2024",
+      "release_date": "2024-03-01",
+      "overview": "Paul, Harkonnen ailesinin saldırısından kurtulduktan sonra Fremenler ile birlikte yaşamaya başlar. Fremenler'in yardımı ile, Arrakis'in kontrolüne yeniden sahip olmak ve evrenin kaderini değiştirmek için mücadele eder. Fremenler, Paul'un liderliğinde Arrakis gezegenini özgürleştireceklerine ve galakside eşitlik ile adaleti sağlayacaklarına inanırlar.",
+      "tagline": "Savaşçılar çok yaşasın.",
+      "runtime": 165,
+      "vote": 8.1,
+      "genres": [
+        "Bilim-Kurgu",
+        "Macera"
+      ],
+      "director": "Deni Vilenüv",
+      "cast": [
+        "Timothee Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin"
+      ],
+      "poster_path": "/tihf8Trht9zP3scmUQfvGlAY9FU.jpg"
+    },
+    {
+      "id": 438631,
+      "title": "Dune: Çöl Gezegeni",
+      "original_title": "Dune",
+      "year": "2021",
+      "release_date": "2021-10-22",
+      "overview": "Paul Atreides, kavrayışının ötesinde büyük bir kaderle dünyaya gelmiş zeki ve yetenekli bir gençtir. Paul, ailesinin ve halkının geleceğini güvence altına almak için evrendeki en tehlikeli gezegene gitmek zorunda kalır. İnsanlığın en büyük potansiyelini açığa çıkarma gücüne sahip, var olan en değerli maddenin tek kaynağı olan gezegenin üzerinde kötü niyetli güçler çatışmaya tutuşurken, yalnızca korkularını yenebilenler hayatta kalabilecektir.",
+      "tagline": "Korku aklın katilidir…",
+      "runtime": 155,
+      "vote": 7.8,
+      "genres": [
+        "Bilim-Kurgu",
+        "Macera"
+      ],
+      "director": "Deni Vilenüv",
+      "cast": [
+        "Timothee Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård"
+      ],
+      "poster_path": "/roeYIqWHyVHcjWDk6SOaepNEk0y.jpg"
+    },
+    {
+      "id": 1401459,
+      "title": "Fjord",
+      "original_title": "Fjord",
+      "year": "2026",
+      "release_date": "2027-01-15",
+      "overview": "Norveç'te yaşayan göçmen bir Rumen ailesi, bir soruşturmaya tabi tutuluyor ve yerel yargı sisteminin incelemesiyle karşı karşıya kalıyor.",
+      "tagline": "",
+      "runtime": 147,
+      "vote": 7.2,
+      "genres": [
+        "Dram"
+      ],
+      "director": "Cristian Mungiu",
+      "cast": [
+        "Sebastian Stan",
+        "Renate Reinsve",
+        "Lisa Carlehed",
+        "Ellen Dorrit Petersen",
+        "Lisa Loven Kongsli"
+      ],
+      "poster_path": "/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg"
+    }
+  ]
+}
