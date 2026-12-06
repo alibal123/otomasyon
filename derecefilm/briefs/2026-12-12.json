@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-12",
+  "kind": "list",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "Tema: macera filmleri. Aşağıdaki 5 filmle bir liste gönderisi hazırla.\nFilmler: [{\"id\": 425, \"title\": \"Buz Devri\", \"year\": \"2002\", \"overview\": \"Buzul çağı, dünyaya hüküm sürmeye başlamıştır. Bu ıssız ve korkunç dünyada bir başlarına olan zavallı hayvanlar, bir şekilde hayatta kalmanın yollarını aramaktadırlar. Uzun tüylü, kendi halinde bir mamut; karizmatik ve dişli bir kaplan ve muzır bir rakun, nasıl olduysa bu kaos esnasında bir araya gelmişlerdir. Bu üç birbirinden farklı türe mensup hayvanın odağında ise tek bir mevzu vardır. Buldukları küçük bebeği, insanlara ulaştırıp o bebeğin hayatını kurtarmak...\", \"genres\": [\"Animasyon\", \"Komedi\", \"Aile\", \"Macera\"], \"vote\": 7.4}, {\"id\": 49051, \"title\": \"Hobbit: Beklenmedik Yolculuk\", \"year\": \"2012\", \"overview\": \"Macera, Erebor’u Gandalf ve efsanevi savaşçı Thorin Oakenshield’in önderliğindeki 13 Cüce’nin yardımıyla geri almak için destansı bir arayışa sürüklenen Bilbo Baggins’in peşini bırakmaz. Yolculukları onları alıştıkları yerlerden uzaklara götürür. Cinler, Orklar ve ölümcül Wargs’larla dolu ve Necromancer olarak tanınan gizemli ve kötü birisinin bulunduğu tehlikeli yerlerden geçerler. Hedefleri Doğu’ya ve Yalnız Dağ’ın çorak yerlerine gitmek olduğu halde, ilk önce Bilbo’nun hayatını sonsuza dek değiştirecek bir yaratık olan Gollum’la karşılaştığı Goblin tünellerinden kaçmaları gerekmektedir. Burada, bir yeraltı gölünün kıyısında Gollum’la yalnız kalan mütevazı Bilbo sadece kendisini bile şaşırtan yaratıcılık ve cesaretin derinliklerini keşfetmekle kalmaz, aynı zamanda beklenmedik ve yararlı niteliklere sahip olan Gollum’un “değerli” yüzüğüne de sahip olur. Bu, Bilbo’nun anlamaya bile başlayamayacağı bir şekilde bütün Orta Dünya’nın kaderine bağlı olan basit bir altın yüzüktür.\", \"genres\": [\"Macera\", \"Fantastik\", \"Aksiyon\"], \"vote\": 7.4}, {\"id\": 1265, \"title\": \"Terabithia Köprüsü\", \"year\": \"2007\", \"overview\": \"Çocukların hayal gücünün sınırı yoktur. Bunun en güzel kanıtı olarak iki çocuğun, hayatın tüm gerçeklerinden uzak, kendi aralarında oluşturdukları yeni bir dünyanın öyküsü Terabithia Köprüsü. Jesse, hayal dünyası oldukça kuvvetli ve gerçek üstü hikayelere de çok meraklı bir çocuktur. Sınıflarına yeni gelen Leslie’nin de kendisiyle benzer bir dünyayı paylaştığını anlaması ile ikili arasında keyifli bir arkadaşlık başlar. Oturduklara yere çok yakın olan bir ormanın içinde sadece kendilerinin bildiği ve görebildiği, içinde devler, troller ve daha bir dolu gizemin bulunduğu, Terabithia isminde bir dünya yaratırlar. Üstelik bu dünyada önemli bir konumları da vardır. Artık kral ve kraliçe olmuşlardır.\", \"genres\": [\"Macera\", \"Dram\", \"Aile\"], \"vote\": 7.4}, {\"id\": 2899, \"title\": \"Asteriks ve Oburiks Görevimiz Kleopatra\", \"year\": \"2002\", \"overview\": \"Güzelliğiyle dört cihana nam salan Kleopatra ile kendini beğenmiş Sezar, Mısır halkı üzerine karşıt görüşlere sahiplerdir. Kleopatra Mısırlıların en az Romalılar kadar kültürlü ve değerli bir medeniyet olduğunu öne sürerken Sezar bunu hiçbir şekilde kabul etmemektedir. Kleopatra bunun üzerine Sezar'ı büyüleyecek bir saray yaptırmaya karar verir. Üç ay gibi imkansız bir sürede bitmesi gereken saray inşaatı için Mimar Temelius görevlendirilir. Bu imkansız görevi tamamlamak için Temelius'un, Asteriks, Oburiks ve Büyüfiks'in yardımlarına ihtiyacı olacaktır.\", \"genres\": [\"Aile\", \"Fantastik\", \"Komedi\", \"Macera\"], \"vote\": 7.4}, {\"id\": 429617, \"title\": \"Örümcek-Adam: Evden Uzakta\", \"year\": \"2019\", \"overview\": \"Avengers: Endgame'deki olayların ardından Peter Parker (Tom Holland), Spider-Man: Far From Home'da geri döner. Dost canlısı mahallemiz Süper Kahraman, en iyi arkadaşları Ned, MJ ve çetenin geri kalanına bir Avrupa tatilinde katılmaya karar verir. Bununla birlikte, Peter'ın süper kahramanları birkaç haftalığına geride bırakma planı, isteksizce Nick Fury'ye (Samuel L. Jackson) birkaç temel yaratık saldırısının gizemini ortaya çıkarmasına yardım etmeyi kabul ettiğinde hızla rafa kaldırılır. Örümcek Adam ve Mysterio (Jake Gyllenhaal), kıtada ortaya çıkan tahribatla savaşmak için güçlerini birleştirir, ancak her şey göründüğü gibi değildir.\", \"genres\": [\"Aksiyon\", \"Macera\", \"Bilim-Kurgu\"], \"vote\": 7.4}]\nJSON: {\"baslik\":\"<=55 karakter, sayı içeren çarpıcı liste başlığı\",\"filmler\":[{\"id\":int,\"neden\":\"<=85 karakter\"}],\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 425,
+      "title": "Buz Devri",
+      "original_title": "Ice Age",
+      "year": "2002",
+      "release_date": "2002-03-14",
+      "overview": "Buzul çağı, dünyaya hüküm sürmeye başlamıştır. Bu ıssız ve korkunç dünyada bir başlarına olan zavallı hayvanlar, bir şekilde hayatta kalmanın yollarını aramaktadırlar. Uzun tüylü, kendi halinde bir mamut; karizmatik ve dişli bir kaplan ve muzır bir rakun, nasıl olduysa bu kaos esnasında bir araya gelmişlerdir. Bu üç birbirinden farklı türe mensup hayvanın odağında ise tek bir mevzu vardır. Buldukları küçük bebeği, insanlara ulaştırıp o bebeğin hayatını kurtarmak...",
+      "tagline": "Dünyanın sonu geldi, buzullar buzullar!",
+      "runtime": 81,
+      "vote": 7.4,
+      "genres": [
+        "Animasyon",
+        "Komedi",
+        "Aile",
+        "Macera"
+      ],
+      "director": "Chris Wedge",
+      "cast": [
+        "Ray Romano",
+        "John Leguizamo",
+        "Denis Leary",
+        "Goran Višnjić",
+        "Jack Black"
+      ],
+      "poster_path": "/aa1EbBjzHHfUry3ymThTuP9BpQp.jpg"
+    },
+    {
+      "id": 49051,
+      "title": "Hobbit: Beklenmedik Yolculuk",
+      "original_title": "The Hobbit: An Unexpected Journey",
+      "year": "2012",
+      "release_date": "2012-12-12",
+      "overview": "Macera, Erebor’u Gandalf ve efsanevi savaşçı Thorin Oakenshield’in önderliğindeki 13 Cüce’nin yardımıyla geri almak için destansı bir arayışa sürüklenen Bilbo Baggins’in peşini bırakmaz. Yolculukları onları alıştıkları yerlerden uzaklara götürür. Cinler, Orklar ve ölümcül Wargs’larla dolu ve Necromancer olarak tanınan gizemli ve kötü birisinin bulunduğu tehlikeli yerlerden geçerler. Hedefleri Doğu’ya ve Yalnız Dağ’ın çorak yerlerine gitmek olduğu halde, ilk önce Bilbo’nun hayatını sonsuza dek değiştirecek bir yaratık olan Gollum’la karşılaştığı Goblin tünellerinden kaçmaları gerekmektedir. Burada, bir yeraltı gölünün kıyısında Gollum’la yalnız kalan mütevazı Bilbo sadece kendisini bile şaşırtan yaratıcılık ve cesaretin derinliklerini keşfetmekle kalmaz, aynı zamanda beklenmedik ve yararlı niteliklere sahip olan Gollum’un “değerli” yüzüğüne de sahip olur. Bu, Bilbo’nun anlamaya bile başlayamayacağı bir şekilde bütün Orta Dünya’nın kaderine bağlı olan basit bir altın yüzüktür.",
+      "tagline": "Bazen küçük bir başlangıçla büyük maceralar başlar.",
+      "runtime": 169,
+      "vote": 7.4,
+      "genres": [
+        "Macera",
+        "Fantastik",
+        "Aksiyon"
+      ],
+      "director": "Peter Jackson",
+      "cast": [
+        "Martin Freeman",
+        "Ian McKellen",
+        "Richard Armitage",
+        "James Nesbitt",
+        "Ken Stott"
+      ],
+      "poster_path": "/3ViE9ZRzaPXbIY7XLtlFdJMCFSm.jpg"
+    },
+    {
+      "id": 1265,
+      "title": "Terabithia Köprüsü",
+      "original_title": "Bridge to Terabithia",
+      "year": "2007",
+      "release_date": "2007-02-15",
+      "overview": "Çocukların hayal gücünün sınırı yoktur. Bunun en güzel kanıtı olarak iki çocuğun, hayatın tüm gerçeklerinden uzak, kendi aralarında oluşturdukları yeni bir dünyanın öyküsü Terabithia Köprüsü. Jesse, hayal dünyası oldukça kuvvetli ve gerçek üstü hikayelere de çok meraklı bir çocuktur. Sınıflarına yeni gelen Leslie’nin de kendisiyle benzer bir dünyayı paylaştığını anlaması ile ikili arasında keyifli bir arkadaşlık başlar. Oturduklara yere çok yakın olan bir ormanın içinde sadece kendilerinin bildiği ve görebildiği, içinde devler, troller ve daha bir dolu gizemin bulunduğu, Terabithia isminde bir dünya yaratırlar. Üstelik bu dünyada önemli bir konumları da vardır. Artık kral ve kraliçe olmuşlardır.",
+      "tagline": "",
+      "runtime": 96,
+      "vote": 7.4,
+      "genres": [
+        "Macera",
+        "Dram",
+        "Aile"
+      ],
+      "director": "Gábor Csupó",
+      "cast": [
+        "Josh Hutcherson",
+        "AnnaSophia Robb",
+        "Zooey Deschanel",
+        "Robert Patrick",
+        "Bailee Madison"
+      ],
+      "poster_path": "/k8a3I6CirbPiemdU2LPyOis51XU.jpg"
+    },
+    {
+      "id": 2899,
+      "title": "Asteriks ve Oburiks Görevimiz Kleopatra",
+      "original_title": "Astérix & Obélix : Mission Cléopâtre",
+      "year": "2002",
+      "release_date": "2002-01-30",
+      "overview": "Güzelliğiyle dört cihana nam salan Kleopatra ile kendini beğenmiş Sezar, Mısır halkı üzerine karşıt görüşlere sahiplerdir. Kleopatra Mısırlıların en az Romalılar kadar kültürlü ve değerli bir medeniyet olduğunu öne sürerken Sezar bunu hiçbir şekilde kabul etmemektedir. Kleopatra bunun üzerine Sezar'ı büyüleyecek bir saray yaptırmaya karar verir. Üç ay gibi imkansız bir sürede bitmesi gereken saray inşaatı için Mimar Temelius görevlendirilir. Bu imkansız görevi tamamlamak için Temelius'un, Asteriks, Oburiks ve Büyüfiks'in yardımlarına ihtiyacı olacaktır.",
+      "tagline": "Antik tarihin en komik filmi!",
+      "runtime": 107,
+      "vote": 7.4,
+      "genres": [
+        "Aile",
+        "Fantastik",
+        "Komedi",
+        "Macera"
+      ],
+      "director": "Alain Chabat",
+      "cast": [
+        "Gérard Depardieu",
+        "Christian Clavier",
+        "Jamel Debbouze",
+        "Monica Bellucci",
+        "Alain Chabat"
+      ],
+      "poster_path": "/2lC9lzozlzVxCsSgPjRz5AWcz00.jpg"
+    },
+    {
+      "id": 429617,
+      "title": "Örümcek-Adam: Evden Uzakta",
+      "original_title": "Spider-Man: Far From Home",
+      "year": "2019",
+      "release_date": "2019-06-28",
+      "overview": "Avengers: Endgame'deki olayların ardından Peter Parker (Tom Holland), Spider-Man: Far From Home'da geri döner. Dost canlısı mahallemiz Süper Kahraman, en iyi arkadaşları Ned, MJ ve çetenin geri kalanına bir Avrupa tatilinde katılmaya karar verir. Bununla birlikte, Peter'ın süper kahramanları birkaç haftalığına geride bırakma planı, isteksizce Nick Fury'ye (Samuel L. Jackson) birkaç temel yaratık saldırısının gizemini ortaya çıkarmasına yardım etmeyi kabul ettiğinde hızla rafa kaldırılır. Örümcek Adam ve Mysterio (Jake Gyllenhaal), kıtada ortaya çıkan tahribatla savaşmak için güçlerini birleştirir, ancak her şey göründüğü gibi değildir.",
+      "tagline": "Örümcek için oyunun sonu yok- Her zamankinden daha yüksekte uçuyor.",
+      "runtime": 129,
+      "vote": 7.4,
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Bilim-Kurgu"
+      ],
+      "director": "Jon Watts",
+      "cast": [
+        "Tom Holland",
+        "Jake Gyllenhaal",
+        "Samuel L. Jackson",
+        "Marisa Tomei",
+        "Jon Favreau"
+      ],
+      "poster_path": "/4tRdNexuqCCVAlHdVyegWdDNZs2.jpg"
+    }
+  ]
+}

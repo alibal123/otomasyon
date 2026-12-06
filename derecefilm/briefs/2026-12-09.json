@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "kind": "doc",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "BELGESEL gönderisi hazırla. Film verisi: {\"title\": \"BTS World Tour: Love Yourself in Seoul\", \"year\": \"2019\", \"overview\": \"BTS World Tour: Love Yourself in Seoul, Güney Kore’nin popüler grubu olan BTS’in konser görüntülerini beyaz perdeye aktarıyor. Filmde, J-Hope, Jeong-guk Jeon, Nam-joon Kim, Seok-jin Kim, Tae-Hyung Kim, Ji-min Park ve Suga’dan oluşan grup üyelerinin “Love Yourself” adını verdikleri dünya turunun ilk ayağı olan Seul Olimpik Stadyumu’ndaki konser performansları yer alıyor.\", \"tagline\": \"\", \"genres\": [\"Müzik\", \"Belgesel\"], \"director\": \"Son Sung-deuk\", \"cast\": [\"RM\", \"Jin\", \"SUGA\", \"j-hope\", \"Jimin\"], \"runtime\": 130, \"vote\": 8.2}\nJSON: {\"slogan\":\"<=70 karakter tek cümle\",\"neden\":\"<=360 karakter, neden izlenmeli (spoilersiz)\",\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 568300,
+      "title": "BTS World Tour: Love Yourself in Seoul",
+      "original_title": "러브 유어셀프 인 서울",
+      "year": "2019",
+      "release_date": "2019-01-26",
+      "overview": "BTS World Tour: Love Yourself in Seoul, Güney Kore’nin popüler grubu olan BTS’in konser görüntülerini beyaz perdeye aktarıyor. Filmde, J-Hope, Jeong-guk Jeon, Nam-joon Kim, Seok-jin Kim, Tae-Hyung Kim, Ji-min Park ve Suga’dan oluşan grup üyelerinin “Love Yourself” adını verdikleri dünya turunun ilk ayağı olan Seul Olimpik Stadyumu’ndaki konser performansları yer alıyor.",
+      "tagline": "",
+      "runtime": 130,
+      "vote": 8.2,
+      "genres": [
+        "Müzik",
+        "Belgesel"
+      ],
+      "director": "Son Sung-deuk",
+      "cast": [
+        "RM",
+        "Jin",
+        "SUGA",
+        "j-hope",
+        "Jimin"
+      ],
+      "poster_path": "/1u0rtWPgYfAWmqveXOsQDvMRODD.jpg"
+    }
+  ]
+}

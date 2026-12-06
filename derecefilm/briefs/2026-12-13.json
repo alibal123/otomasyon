@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "kind": "single",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "TEK FİLM gönderisi hazırla. Film verisi: {\"title\": \"Akıl Oyunları\", \"year\": \"2001\", \"overview\": \"John Forbes Nash kazandığı bir bursla Princeton Üniversitesi'nde öğrenim görmeye başlar. Bu süreçte parlak zekasını her daim hissettiren ancak çevresindekilerle uyum sorunu yaşayan dahi Nash, inanılmaz bir teoriyi ortaya sürüp kanıtlama aşamasına kadar gelir. Böylece matematik çevrelerince ününü yayan dahi adam zamanla şizofreni belirtileriyle mücadele etmeye başlar. Nash artık kendi kurgusal gerçekliklerinden oluşturduğu dünyasıyla asıl gerçekleri ayırt edemeyecek bir aşamaya gelir.\", \"tagline\": \"Dünyayı kimsenin hayal bile edemeyeceği bir şekilde gördü.\", \"genres\": [\"Dram\", \"Romantik\"], \"director\": \"Ron Howard\", \"cast\": [\"Russell Crowe\", \"Jennifer Connelly\", \"Ed Harris\", \"Paul Bettany\", \"Christopher Plummer\"], \"runtime\": 136, \"vote\": 7.9}\nJSON: {\"slogan\":\"<=70 karakter tek cümle\",\"neden\":\"<=360 karakter, neden izlenmeli (spoilersiz)\",\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 453,
+      "title": "Akıl Oyunları",
+      "original_title": "A Beautiful Mind",
+      "year": "2001",
+      "release_date": "2001-12-14",
+      "overview": "John Forbes Nash kazandığı bir bursla Princeton Üniversitesi'nde öğrenim görmeye başlar. Bu süreçte parlak zekasını her daim hissettiren ancak çevresindekilerle uyum sorunu yaşayan dahi Nash, inanılmaz bir teoriyi ortaya sürüp kanıtlama aşamasına kadar gelir. Böylece matematik çevrelerince ününü yayan dahi adam zamanla şizofreni belirtileriyle mücadele etmeye başlar. Nash artık kendi kurgusal gerçekliklerinden oluşturduğu dünyasıyla asıl gerçekleri ayırt edemeyecek bir aşamaya gelir.",
+      "tagline": "Dünyayı kimsenin hayal bile edemeyeceği bir şekilde gördü.",
+      "runtime": 136,
+      "vote": 7.9,
+      "genres": [
+        "Dram",
+        "Romantik"
+      ],
+      "director": "Ron Howard",
+      "cast": [
+        "Russell Crowe",
+        "Jennifer Connelly",
+        "Ed Harris",
+        "Paul Bettany",
+        "Christopher Plummer"
+      ],
+      "poster_path": "/iQNRCyDdb5wxOmmkou7t5kKKZaU.jpg"
+    }
+  ]
+}

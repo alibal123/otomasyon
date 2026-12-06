@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-07",
+  "kind": "list",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "Tema: macera filmleri. Aşağıdaki 5 filmle bir liste gönderisi hazırla.\nFilmler: [{\"id\": 121, \"title\": \"Yüzüklerin Efendisi: İki Kule\", \"year\": \"2002\", \"overview\": \"Yollarını kaybetmiş Hobbitler Frodo ve Sam, esrarengiz Gollum'un kendilerini takip ettiğini farkederler ve onu yakalarlar. Bir zamanlar bir Hobbit olan ve beş yüz yıl sahip olduğu Yüzük tarafından bozulup bir yaratığa dönüştürülen Gollum, kendisini serbest bırakmaları karşılığında, Hobbitleri Mordor'un Kara Kapıları'na götürmeye söz verir. Sam, yeni yol arkadaşına güvenmezken Frodo ise bir zamanlar kendisi gibi bu yüzüğü taşıyan Gollum'a acır. Başka şansı kalmadığı için Gollum'u takip eder.\", \"genres\": [\"Macera\", \"Fantastik\", \"Aksiyon\"], \"vote\": 8.4}, {\"id\": 9802, \"title\": \"Kaya\", \"year\": \"1996\", \"overview\": \"Bir grup asi deniz komandosu, kimyasal silahlarla birlikte Alcatraz adasını ele geçirir ve turistleri rehin alırlar. Liderleri, eski bir savaş kahramanı olan bir generaldir. Gizli operasyonlarda ölen askerlerin ailelerine ödenmek üzere 100 milyon dolar fidye isterler. Aksi takdirde San Fransisco körfezini kimyasal silahlarla bombalayacaklardır. Onları durdurabilecek iki kişi, Alcatraz'dan kaçabilmiş tek mahkum ve bir kimyasal silah uzmanı zamana karşı ölümcül bir mücadeleye girişirler.\", \"genres\": [\"Aksiyon\", \"Macera\", \"Gerilim\"], \"vote\": 7.2}, {\"id\": 120, \"title\": \"Yüzüklerin Efendisi: Yüzük Kardeşliği\", \"year\": \"2001\", \"overview\": \"İyiyle kötü arasındaki mücadelenin epik bir anlatımı olan bu filmde, dünyanın kaderini değişterecek olan bir yüzükten kurtulmak için verilen mücadele anlatılıyor. Yıllar önce üretilen ve Orta Dünya topraklarına kandan başka hiçbir şey getirmeyen yüzüklerin sonuncusu, üretiminden yüz yıllar sonra ortaya çıkar. Amcasının kendisine emanet ettiği yüzüğün nelere kadir olduğundan habersiz olan Frodo, büyücü Gandalf'ın anlattıkları sonrasında dehşete kapılır. Bu yüzükten ve savaşlardan kurtulmanın, gücünü toplamaya çalışan Sauron'u engellemenin tek yolu yüzüğü yok etmektir. Yüzüğü yok edilebileceği tek yer olan Mordor'a götürmek için kendini feda eden savaşçılardan oluşan bir ekip oluşturulur. Çok uzun ve çetin geçecek olan yolculuk başlar. Orta Dünya'nın kaderi, bu insanların ellerindedir.\", \"genres\": [\"Macera\", \"Fantastik\", \"Aksiyon\"], \"vote\": 8.5}, {\"id\": 315162, \"title\": \"Çizmeli Kedi: Son Dilek\", \"year\": \"2022\", \"overview\": \"Herkesin sevgilisi, korkusuz kedi geri dönüyor. Çizmeli Kedi tehlike tutkusunun ve güvenliği ihmal etmesinin zarar verdiğini keşfediyor ve kötülüğüyle nam salmış, efsanevi Dilek Yıldızı’nı bulmak için Kara Orman’a doğru destansı bir yolculuğa çıkıyor. Ancak sadece tek bir canı kalan Çizmeli Kedi’nin boyun eğmesi, eski ortağı ve düşmanı olan çekici Yumuşak Pati Kitty’den yardım istemesi gerekecektir.\", \"genres\": [\"Animasyon\", \"Macera\", \"Fantastik\", \"Komedi\", \"Aile\"], \"vote\": 8.2}, {\"id\": 1271, \"title\": \"300 Spartalı\", \"year\": \"2007\", \"overview\": \"Pers Kralı Xerxes, zafer kazanmaya alışmış güçlü ordusunu yine kendinden emin bir eda ile Yunan Krallıkları üzerine yollar. Ne denli güçlü bir ordu ile karşı karşıya olduğunun farkında olan Sparta Kralı, Tanrıları savaşmaya ikna edemeyince en cesur 300 askerini toplayarak Thermopylae'de Perslilerle savaşmaya gider. Çocukluklarından beri tamamen savaşçı olarak yetiştirilmiş olan bu 300 asker, hayatlarının en büyük mücadelesini vereceklerdir. Ölüm ne kadar kaçınılmaz olsa da cesaretleri ve güçleri bunu yenmeye hazırdır. Büyük bir dirençle düşmana karşı koyarken bir yandan da savaşmama kararı ile yanlış bir karar vermiş olan konseyin yanlışını anlayarak orduyu savaşa göndermesini bekleyeceklerdir.\", \"genres\": [\"Aksiyon\", \"Macera\", \"Savaş\"], \"vote\": 7.2}]\nJSON: {\"baslik\":\"<=55 karakter, sayı içeren çarpıcı liste başlığı\",\"filmler\":[{\"id\":int,\"neden\":\"<=85 karakter\"}],\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 121,
+      "title": "Yüzüklerin Efendisi: İki Kule",
+      "original_title": "The Lord of the Rings: The Two Towers",
+      "year": "2002",
+      "release_date": "2002-12-18",
+      "overview": "Yollarını kaybetmiş Hobbitler Frodo ve Sam, esrarengiz Gollum'un kendilerini takip ettiğini farkederler ve onu yakalarlar. Bir zamanlar bir Hobbit olan ve beş yüz yıl sahip olduğu Yüzük tarafından bozulup bir yaratığa dönüştürülen Gollum, kendisini serbest bırakmaları karşılığında, Hobbitleri Mordor'un Kara Kapıları'na götürmeye söz verir. Sam, yeni yol arkadaşına güvenmezken Frodo ise bir zamanlar kendisi gibi bu yüzüğü taşıyan Gollum'a acır. Başka şansı kalmadığı için Gollum'u takip eder.",
+      "tagline": "Yeni bir güç yükseliyor.",
+      "runtime": 236,
+      "vote": 8.4,
+      "genres": [
+        "Macera",
+        "Fantastik",
+        "Aksiyon"
+      ],
+      "director": "Peter Jackson",
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Andy Serkis"
+      ],
+      "poster_path": "/AaiH8Yocbg0VMfs0PyXJTJbWrp2.jpg"
+    },
+    {
+      "id": 9802,
+      "title": "Kaya",
+      "original_title": "The Rock",
+      "year": "1996",
+      "release_date": "1996-06-07",
+      "overview": "Bir grup asi deniz komandosu, kimyasal silahlarla birlikte Alcatraz adasını ele geçirir ve turistleri rehin alırlar. Liderleri, eski bir savaş kahramanı olan bir generaldir. Gizli operasyonlarda ölen askerlerin ailelerine ödenmek üzere 100 milyon dolar fidye isterler. Aksi takdirde San Fransisco körfezini kimyasal silahlarla bombalayacaklardır. Onları durdurabilecek iki kişi, Alcatraz'dan kaçabilmiş tek mahkum ve bir kimyasal silah uzmanı zamana karşı ölümcül bir mücadeleye girişirler.",
+      "tagline": "Alcatraz. Sadece bir kişi kaçabildi. Şimdi beş milyon insanın hayatı iki kişinin içeri girmelerine bağlı.",
+      "runtime": 136,
+      "vote": 7.2,
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Gerilim"
+      ],
+      "director": "Michael Bay",
+      "cast": [
+        "Sean Connery",
+        "Nicolas Cage",
+        "Ed Harris",
+        "John Spencer",
+        "David Morse"
+      ],
+      "poster_path": "/jbzpDkVOUVFia1i7JtOA0tuQ2ED.jpg"
+    },
+    {
+      "id": 120,
+      "title": "Yüzüklerin Efendisi: Yüzük Kardeşliği",
+      "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": "2001",
+      "release_date": "2001-12-18",
+      "overview": "İyiyle kötü arasındaki mücadelenin epik bir anlatımı olan bu filmde, dünyanın kaderini değişterecek olan bir yüzükten kurtulmak için verilen mücadele anlatılıyor. Yıllar önce üretilen ve Orta Dünya topraklarına kandan başka hiçbir şey getirmeyen yüzüklerin sonuncusu, üretiminden yüz yıllar sonra ortaya çıkar. Amcasının kendisine emanet ettiği yüzüğün nelere kadir olduğundan habersiz olan Frodo, büyücü Gandalf'ın anlattıkları sonrasında dehşete kapılır. Bu yüzükten ve savaşlardan kurtulmanın, gücünü toplamaya çalışan Sauron'u engellemenin tek yolu yüzüğü yok etmektir. Yüzüğü yok edilebileceği tek yer olan Mordor'a götürmek için kendini feda eden savaşçılardan oluşan bir ekip oluşturulur. Çok uzun ve çetin geçecek olan yolculuk başlar. Orta Dünya'nın kaderi, bu insanların ellerindedir.",
+      "tagline": "Hepsine hükmedecek tek bir yüzük.",
+      "runtime": 228,
+      "vote": 8.5,
+      "genres": [
+        "Macera",
+        "Fantastik",
+        "Aksiyon"
+      ],
+      "director": "Peter Jackson",
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Ian Holm"
+      ],
+      "poster_path": "/37kdeAEyw8YlVLaAhYazBRAni9S.jpg"
+    },
+    {
+      "id": 315162,
+      "title": "Çizmeli Kedi: Son Dilek",
+      "original_title": "Puss in Boots: The Last Wish",
+      "year": "2022",
+      "release_date": "2022-12-07",
+      "overview": "Herkesin sevgilisi, korkusuz kedi geri dönüyor. Çizmeli Kedi tehlike tutkusunun ve güvenliği ihmal etmesinin zarar verdiğini keşfediyor ve kötülüğüyle nam salmış, efsanevi Dilek Yıldızı’nı bulmak için Kara Orman’a doğru destansı bir yolculuğa çıkıyor. Ancak sadece tek bir canı kalan Çizmeli Kedi’nin boyun eğmesi, eski ortağı ve düşmanı olan çekici Yumuşak Pati Kitty’den yardım istemesi gerekecektir.",
+      "tagline": "Küçük arkadaşlarına selam söyle.",
+      "runtime": 103,
+      "vote": 8.2,
+      "genres": [
+        "Animasyon",
+        "Macera",
+        "Fantastik",
+        "Komedi",
+        "Aile"
+      ],
+      "director": "Joel Crawford",
+      "cast": [
+        "Antonio Banderas",
+        "Salma Hayek Pinault",
+        "Harvey Guillén",
+        "Wagner Moura",
+        "Florence Pugh"
+      ],
+      "poster_path": "/8HrGy5aPcOwqpykEFyDGegT4gsR.jpg"
+    },
+    {
+      "id": 1271,
+      "title": "300 Spartalı",
+      "original_title": "300",
+      "year": "2007",
+      "release_date": "2007-03-07",
+      "overview": "Pers Kralı Xerxes, zafer kazanmaya alışmış güçlü ordusunu yine kendinden emin bir eda ile Yunan Krallıkları üzerine yollar. Ne denli güçlü bir ordu ile karşı karşıya olduğunun farkında olan Sparta Kralı, Tanrıları savaşmaya ikna edemeyince en cesur 300 askerini toplayarak Thermopylae'de Perslilerle savaşmaya gider. Çocukluklarından beri tamamen savaşçı olarak yetiştirilmiş olan bu 300 asker, hayatlarının en büyük mücadelesini vereceklerdir. Ölüm ne kadar kaçınılmaz olsa da cesaretleri ve güçleri bunu yenmeye hazırdır. Büyük bir dirençle düşmana karşı koyarken bir yandan da savaşmama kararı ile yanlış bir karar vermiş olan konseyin yanlışını anlayarak orduyu savaşa göndermesini bekleyeceklerdir.",
+      "tagline": "",
+      "runtime": 117,
+      "vote": 7.2,
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Savaş"
+      ],
+      "director": "Zack Snyder",
+      "cast": [
+        "Gerard Butler",
+        "Lena Headey",
+        "Dominic West",
+        "David Wenham",
+        "Vincent Regan"
+      ],
+      "poster_path": "/i2XE3HrL7s01HwElCkvno86pU0Q.jpg"
+    }
+  ]
+}

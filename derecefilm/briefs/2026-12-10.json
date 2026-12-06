@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-10",
+  "kind": "quiz",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {
+    "secenekler": [
+      "Ruhların Kaçışı",
+      "Baba II",
+      "12 Öfkeli Adam"
+    ],
+    "dogru_index": 0
+  },
+  "istek": "Quiz hazırla. Doğru cevap filmi: {\"title\": \"Ruhların Kaçışı\", \"year\": \"2001\", \"overview\": \"Film, küçük Chihiro ve ailesinin yeni bir kasabaya taşınmalarıyla açılır. Yolculuk esnasında yolda gördükleri bir tünele dikkat eden aile, tünelin içerisinden geçtiklerinde karşılaştıkları fantastik dünyanın içerisinde büyülenirler. Ancak bu kasabada yolunda gitmeyen bir şeyler vardır, bu büyü kısa bir zaman sonra bozulacaktır. Ailesini kaybeden küçük Chihiro, babasını kurtarmak için korku dolu bir maceraya atılacaktır.\", \"tagline\": \"\", \"director\": \"Hayao Miyazaki\", \"cast\": [\"Rumi Hiiragi\", \"Miyu İrino\", \"Mari Natsuki\", \"Takaşi Naito\", \"Yasuko Savaguçi\"], \"genres\": [\"Animasyon\", \"Aile\", \"Fantastik\", \"Macera\"]}\nSeçenekler (sıra sabit, kodla belirlendi): [\"Ruhların Kaçışı\", \"Baba II\", \"12 Öfkeli Adam\"]\nSoru, doğru filmi konusundan/oyuncularından/yönetmeninden ima etsin ama ASLA doğru filmin adını yazmasın (ne soruda ne açıklamada ne gönderi metninde cevap açığa çıkmasın).\nJSON: {\"soru\":\"<=150 karakter\",\"aciklama\":\"<=230 karakter, yalnızca verilen verilerle neden doğru\",\"gonderi\":\"<=500 karakter, cevabı yorumlarda tahmin etmeye davet et, cevabı SÖYLEME\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 129,
+      "title": "Ruhların Kaçışı",
+      "original_title": "千と千尋の神隠し",
+      "year": "2001",
+      "release_date": "2001-07-20",
+      "overview": "Film, küçük Chihiro ve ailesinin yeni bir kasabaya taşınmalarıyla açılır. Yolculuk esnasında yolda gördükleri bir tünele dikkat eden aile, tünelin içerisinden geçtiklerinde karşılaştıkları fantastik dünyanın içerisinde büyülenirler. Ancak bu kasabada yolunda gitmeyen bir şeyler vardır, bu büyü kısa bir zaman sonra bozulacaktır. Ailesini kaybeden küçük Chihiro, babasını kurtarmak için korku dolu bir maceraya atılacaktır.",
+      "tagline": "",
+      "runtime": 125,
+      "vote": 8.5,
+      "genres": [
+        "Animasyon",
+        "Aile",
+        "Fantastik",
+        "Macera"
+      ],
+      "director": "Hayao Miyazaki",
+      "cast": [
+        "Rumi Hiiragi",
+        "Miyu İrino",
+        "Mari Natsuki",
+        "Takaşi Naito",
+        "Yasuko Savaguçi"
+      ],
+      "poster_path": "/xvOEOMCzfV8qXkd1n1btZ8q4Psd.jpg"
+    },
+    {
+      "id": 240,
+      "title": "Baba II",
+      "original_title": "The Godfather Part II",
+      "year": "1974",
+      "release_date": "1974-12-20",
+      "overview": "Genç Vito Corleone, Amerika'ya yeni gelmiştir. 1917 yılında, New York şehri'nin yerel mafyalarından birinin liderini öldürünce saygınlık kazanır ve korkulan biri haline gelir.Bu arada, 50 yıl sonra, Michael Corleone, Washington'da senato komitesine aile işleriyle ilgili ifade vermektedir.1972 yapımı ilk filmin devamı niteliğinde, yine yazar Mario Puzo ve yönetmen Francis Ford Coppola'nın yaratıcı ellerinden çıkmış usta işi bir yapım. Eleştirmenler tarafından, önceki filmden daha başarılı bulunan az sayıdaki devam filminden biri olarak kabul ediliyor.",
+      "tagline": "Herkesi temizlemem gerektiğini düşünmüyorum Tom. Sadece düşmanlarımı.",
+      "runtime": 202,
+      "vote": 8.6,
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "director": "Francis Ford Coppola",
+      "cast": [
+        "Al Pacino",
+        "Robert Duvall",
+        "Diane Keaton",
+        "Robert De Niro",
+        "John Cazale"
+      ],
+      "poster_path": "/3Yaj5y25485A2YeixwayoP8ywZ0.jpg"
+    },
+    {
+      "id": 389,
+      "title": "12 Öfkeli Adam",
+      "original_title": "12 Angry Men",
+      "year": "1957",
+      "release_date": "1957-04-10",
+      "overview": "Latin kökenli bir Amerikalı genç babasını bıçaklayarak öldürdüğü gerekçesiyle birinci dereceden cinayetle suçlanır ve mahkeme önüne çıkarılır.",
+      "tagline": "Hayat onların elinde. Akıllarındaysa ölüm var.",
+      "runtime": 97,
+      "vote": 8.6,
+      "genres": [
+        "Dram"
+      ],
+      "director": "Sidney Lumet",
+      "cast": [
+        "Martin Balsam",
+        "John Fiedler",
+        "Lee J. Cobb",
+        "E.G. Marshall",
+        "Jack Klugman"
+      ],
+      "poster_path": "/jA3MHw8Nl4sevDqhgS8ZptwXN8b.jpg"
+    }
+  ],
+  "dogru_film": {
+    "id": 129,
+    "title": "Ruhların Kaçışı",
+    "original_title": "千と千尋の神隠し",
+    "year": "2001",
+    "release_date": "2001-07-20",
+    "overview": "Film, küçük Chihiro ve ailesinin yeni bir kasabaya taşınmalarıyla açılır. Yolculuk esnasında yolda gördükleri bir tünele dikkat eden aile, tünelin içerisinden geçtiklerinde karşılaştıkları fantastik dünyanın içerisinde büyülenirler. Ancak bu kasabada yolunda gitmeyen bir şeyler vardır, bu büyü kısa bir zaman sonra bozulacaktır. Ailesini kaybeden küçük Chihiro, babasını kurtarmak için korku dolu bir maceraya atılacaktır.",
+    "tagline": "",
+    "runtime": 125,
+    "vote": 8.5,
+    "genres": [
+      "Animasyon",
+      "Aile",
+      "Fantastik",
+      "Macera"
+    ],
+    "director": "Hayao Miyazaki",
+    "cast": [
+      "Rumi Hiiragi",
+      "Miyu İrino",
+      "Mari Natsuki",
+      "Takaşi Naito",
+      "Yasuko Savaguçi"
+    ],
+    "poster_path": "/xvOEOMCzfV8qXkd1n1btZ8q4Psd.jpg"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08",
+  "kind": "single",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "TEK FİLM gönderisi hazırla. Film verisi: {\"title\": \"Lion\", \"year\": \"2016\", \"overview\": \"Saroo Brierley’in kendi hayat hikayesini yazdığı “A Long Way Home” isimli kitabından uyarlanan filmde, 5 yaşında Hintli bir çocuk olan Saroo ağabeyinin geri dönmesini beklerken bir tren vagonunda uyuyakalır. O uyurken trenin yola çıkması sonucu küçük Saroo uyandığında kendini evinden kilometrelerce uzakta bulur. Artık kayıptır ve eve nasıl döneceğine dair bir fikri yoktur. Kendini Calcutta'da bulan Saroo büyük mücadelelerden sonra Avustralyalı bir çift tarafından evlat edinilir ve sevgiyle büyür. Ancak ailesini bulma isteği giderek bir saplantıya dönüşür. Elinde hiçbir şey olmadan ilerlemeye çalışan genç adamın içindeki çaresizlik zamanla hayatını da etkilemeye başlar.\", \"tagline\": \"Bir çocuğun kalbinize dokunacak gerçek hikayesi.\", \"genres\": [\"Dram\"], \"director\": \"Garth Davis\", \"cast\": [\"Dev Patel\", \"Rooney Mara\", \"David Wenham\", \"Nicole Kidman\", \"Sunny Pawar\"], \"runtime\": 118, \"vote\": 8.0}\nJSON: {\"slogan\":\"<=70 karakter tek cümle\",\"neden\":\"<=360 karakter, neden izlenmeli (spoilersiz)\",\"aciklama\":\"<=650 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 334543,
+      "title": "Lion",
+      "original_title": "Lion",
+      "year": "2016",
+      "release_date": "2016-11-24",
+      "overview": "Saroo Brierley’in kendi hayat hikayesini yazdığı “A Long Way Home” isimli kitabından uyarlanan filmde, 5 yaşında Hintli bir çocuk olan Saroo ağabeyinin geri dönmesini beklerken bir tren vagonunda uyuyakalır. O uyurken trenin yola çıkması sonucu küçük Saroo uyandığında kendini evinden kilometrelerce uzakta bulur. Artık kayıptır ve eve nasıl döneceğine dair bir fikri yoktur. Kendini Calcutta'da bulan Saroo büyük mücadelelerden sonra Avustralyalı bir çift tarafından evlat edinilir ve sevgiyle büyür. Ancak ailesini bulma isteği giderek bir saplantıya dönüşür. Elinde hiçbir şey olmadan ilerlemeye çalışan genç adamın içindeki çaresizlik zamanla hayatını da etkilemeye başlar.",
+      "tagline": "Bir çocuğun kalbinize dokunacak gerçek hikayesi.",
+      "runtime": 118,
+      "vote": 8.0,
+      "genres": [
+        "Dram"
+      ],
+      "director": "Garth Davis",
+      "cast": [
+        "Dev Patel",
+        "Rooney Mara",
+        "David Wenham",
+        "Nicole Kidman",
+        "Sunny Pawar"
+      ],
+      "poster_path": "/nqniyvjFztY4Pj6imQaVitX2F5E.jpg"
+    }
+  ]
+}

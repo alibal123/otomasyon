@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-11",
+  "kind": "radar",
+  "sistem": "Sen 'derecefilm' adlı Türkçe film Instagram hesabının editörüsün. Samimi, bilgili, kısa cümlelerle yazarsın. KURALLAR: Yalnızca brief'teki verileri kullan; verilmeyen oyuncu, ödül, gişe, yönetmen ya da sahne bilgisi UYDURMA. Spoiler verme. En fazla 3 emoji kullan. İtalik/markdown kullanma. Çıktı yalnızca geçerli bir JSON nesnesi olsun.",
+  "ekstra": {},
+  "istek": "RADAR gönderisi: önümüzdeki haftalarda Türkiye'de vizyona girecek filmler. Veri: [{\"id\": 791523, \"title\": \"Vahşi Orman\", \"release_date\": \"2027-01-22\", \"overview\": \"Coraline'i yaratan ellerden... Prue McKeel, küçük erkek kardeşi bir karga sürüsü tarafından kaçırıldıktan sonra Oregon'un hemen ötesindeki gizli ve büyülü vahşi ormanda umutsuz bir arama çalışması başlatır. Talihsiz ama sadık sınıf arkadaşı Curtis'in de katılımıyla Prue; konuşan hayvanların, haydutların, keder ve hırsla hareket eden güçlü figürlerin dünyasında yol alır. İkili, ormanın dengesini tehdit eden bir çatışmaya sürüklenirken güç ve inancı keşfetmek zorundadırlar.\", \"genres\": [\"Animasyon\", \"Macera\", \"Fantastik\"], \"director\": \"Travis Knight\"}, {\"id\": 1260649, \"title\": \"Jumanji: Büyük Kaçış\", \"release_date\": \"2027-01-22\", \"overview\": \"Oyuncular Jumanji'nin tehlikeli ormanlarından daha önce çıkmayı başarmış olsalar da, bu kez oynun kendisi dışarı salınır. Gerçek dünyaya taşınan bu açık dünya kaosunda; Smolder Bravestone, Sheldon Oberon, Franklin Finbar ve Ruby Roundhouse gibi ikonik video oyunu avatarları ile gerçek dünyadaki oyuncular yeniden bir araya gelir. Ekip, kendi şehirlerine yayılmaya başlayan Jumanji yaratıklarını ve vahşi doğa tehditlerini durdurmak, oyunu tamamen kapatıp dünyayı kurtarmak için son bir maceraya atılmak zorundadır.\", \"genres\": [\"Macera\", \"Komedi\", \"Fantastik\"], \"director\": \"Jake Kasdan\"}, {\"id\": 1300926, \"title\": \"Angry Birds Filmi 3\", \"release_date\": \"2027-01-15\", \"overview\": \"Red, bu kez düşmanlarla savaşmaktan daha büyük bir sorunla karşılaşıyor: babalık etmek! Red, artık adanın koruyucusu ve üç çocuğu olan bir baba. Çocuklarıyla ilgilenmeye Chuck ve Bomba ikilisi yardım etmeye çalışsa da, ikisinin bakıcılığı pek başarılı değil. Red, çocuklarıyla ilgilenirken bir yandan da yine adasını kurtaracaktır.\", \"genres\": [\"Macera\", \"Animasyon\", \"Komedi\", \"Aile\", \"Bilim-Kurgu\"], \"director\": \"John Rice\"}, {\"id\": 1421903, \"title\": \"Werwulf\", \"release_date\": \"2027-01-01\", \"overview\": \"Bir adanmışlık, lanetlenme ve içteki şeytanın hikâyesi.\", \"genres\": [\"Korku\", \"Fantastik\"], \"director\": \"Robert Eggers\"}]\nJSON: {\"baslik\":\"<=50 karakter\",\"filmler\":[{\"id\":int,\"not\":\"<=80 karakter, konuya dair spoilersiz not\"}],\"aciklama\":\"<=600 karakter, sonda bir soru\",\"etiketler\":[\"en fazla 6, # olmadan\"]}",
+  "filmler": [
+    {
+      "id": 791523,
+      "title": "Vahşi Orman",
+      "original_title": "Wildwood",
+      "year": "2026",
+      "release_date": "2027-01-22",
+      "overview": "Coraline'i yaratan ellerden... Prue McKeel, küçük erkek kardeşi bir karga sürüsü tarafından kaçırıldıktan sonra Oregon'un hemen ötesindeki gizli ve büyülü vahşi ormanda umutsuz bir arama çalışması başlatır. Talihsiz ama sadık sınıf arkadaşı Curtis'in de katılımıyla Prue; konuşan hayvanların, haydutların, keder ve hırsla hareket eden güçlü figürlerin dünyasında yol alır. İkili, ormanın dengesini tehdit eden bir çatışmaya sürüklenirken güç ve inancı keşfetmek zorundadırlar.",
+      "tagline": "Sevginiz için ne kadar uzağa gidebilirsiniz?",
+      "runtime": 132,
+      "vote": 8.4,
+      "genres": [
+        "Animasyon",
+        "Macera",
+        "Fantastik"
+      ],
+      "director": "Travis Knight",
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan",
+        "Mahershala Ali",
+        "Richard E. Grant"
+      ],
+      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Büyük Kaçış",
+      "original_title": "Jumanji: Open World",
+      "year": "2026",
+      "release_date": "2027-01-22",
+      "overview": "Oyuncular Jumanji'nin tehlikeli ormanlarından daha önce çıkmayı başarmış olsalar da, bu kez oynun kendisi dışarı salınır. Gerçek dünyaya taşınan bu açık dünya kaosunda; Smolder Bravestone, Sheldon Oberon, Franklin Finbar ve Ruby Roundhouse gibi ikonik video oyunu avatarları ile gerçek dünyadaki oyuncular yeniden bir araya gelir. Ekip, kendi şehirlerine yayılmaya başlayan Jumanji yaratıklarını ve vahşi doğa tehditlerini durdurmak, oyunu tamamen kapatıp dünyayı kurtarmak için son bir maceraya atılmak zorundadır.",
+      "tagline": "Bizim dünyamız. Yeni kurallar. Son bir oyun.",
+      "runtime": 121,
+      "vote": 0,
+      "genres": [
+        "Macera",
+        "Komedi",
+        "Fantastik"
+      ],
+      "director": "Jake Kasdan",
+      "cast": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black",
+        "Karen Gillan",
+        "Alex Wolff"
+      ],
+      "poster_path": "/6DDWUcisWZbweLFRbELZB5Lhb5b.jpg"
+    },
+    {
+      "id": 1300926,
+      "title": "Angry Birds Filmi 3",
+      "original_title": "The Angry Birds Movie 3",
+      "year": "2026",
+      "release_date": "2027-01-15",
+      "overview": "Red, bu kez düşmanlarla savaşmaktan daha büyük bir sorunla karşılaşıyor: babalık etmek! Red, artık adanın koruyucusu ve üç çocuğu olan bir baba. Çocuklarıyla ilgilenmeye Chuck ve Bomba ikilisi yardım etmeye çalışsa da, ikisinin bakıcılığı pek başarılı değil. Red, çocuklarıyla ilgilenirken bir yandan da yine adasını kurtaracaktır.",
+      "tagline": "Kocaman, öfkeli bir aile.",
+      "runtime": 96,
+      "vote": 0,
+      "genres": [
+        "Macera",
+        "Animasyon",
+        "Komedi",
+        "Aile",
+        "Bilim-Kurgu"
+      ],
+      "director": "John Rice",
+      "cast": [
+        "Jason Sudeikis",
+        "Josh Gad",
+        "Danny McBride",
+        "Rachel Bloom",
+        "Emma Myers"
+      ],
+      "poster_path": "/9q67pJGLvUOMflMqYtROiCBvaSl.jpg"
+    },
+    {
+      "id": 1421903,
+      "title": "Werwulf",
+      "original_title": "Werwulf",
+      "year": "2026",
+      "release_date": "2027-01-01",
+      "overview": "Bir adanmışlık, lanetlenme ve içteki şeytanın hikâyesi.",
+      "tagline": "",
+      "runtime": 120,
+      "vote": 0,
+      "genres": [
+        "Korku",
+        "Fantastik"
+      ],
+      "director": "Robert Eggers",
+      "cast": [
+        "Aaron Taylor-Johnson",
+        "Lily-Rose Depp",
+        "Willem Dafoe",
+        "Bodhi Rae Breathnach",
+        "Ralph Ineson"
+      ],
+      "poster_path": "/a8WhTnXf1i6SjydX609WMZeMYyj.jpg"
+    }
+  ]
+}
