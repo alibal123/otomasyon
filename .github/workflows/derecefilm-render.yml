@@ -2,12 +2,11 @@ name: derecefilm-2-gorsel-uretimi
 
 # Aşama 3/3. Bulut görevi derecefilm/metin/*.json dosyalarını push edince görselleri üretir.
 # Pazar 14:00'te (İstanbul) ayrıca kontrol eder: metni yazılmamış gün varsa issue açar.
+# DURDURULDU (10 Aralık 2026): Pazar kontrol zamanlayıcısı kaldırıldı; metin push'u ve elle çalıştırma duruyor.
 on:
   push:
     branches: [main]
     paths: ["derecefilm/metin/**"]
-  schedule:
-    - cron: "0 11 * * 0"
   workflow_dispatch:
 
 permissions:

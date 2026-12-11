@@ -1,10 +1,8 @@
 name: derecefilm-gunluk-paylasim
 
+# DURDURULDU (10 Aralık 2026): Bu akış 5 Ekim'den beri hiç paylaşım yapamadı. @derecefilm yayınları
+# alibal123/Ali deposundaki akışla yapılıyor. Zamanlayıcı kaldırıldı; gerekirse elle (workflow_dispatch) çalışır.
 on:
-  schedule:
-    # 16:30 UTC = 19:30 İstanbul. GitHub cron'u dakikalarca gecikebildiği için erken başlatılır;
-    # betik 20:00'ı (İstanbul) bekleyip tam saatinde paylaşır. 22:00'dan sonra paylaşmaz (telafi yok).
-    - cron: "30 16 * * *"
   workflow_dispatch:
 
 permissions:
