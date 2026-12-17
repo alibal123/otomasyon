@@ -1,20 +1,20 @@
-# Görev: derecefilm haftalık metinleri (Pazar 11:00 İstanbul)
+# Görev: derecefilm haftalık içerik (Pazar 11:00 İstanbul)
 
-Bu depoda `derecefilm/briefs/` altında sonraki haftanın her günü için bir brief dosyası (`TARİH.json`) var.
-Metni henüz yazılmamış olanlar için `derecefilm/metin/TARİH.json` dosyasını sen yaz.
+**17 Aralık 2026 güncellemesi:** Bu depodaki eski brief akışı (`derecefilm/briefs/` → `derecefilm/metin/`) 11 Aralık'ta durduruldu (PR #79). Yeni brief üretilmiyor; bu depoda yazılacak metin yok.
+
+Derece Film'in güncel haftalık akışı artık `alibal123/Ali` deposunda, `main` dalında. Tek geçerli talimat o depodaki `WEEKLY_TASK.md` dosyasıdır (en üstteki "GÜNCEL DÜZEN" bölümü her şeyin üstündedir).
 
 ## Adımlar
-1. `git pull` ile depoyu güncelle.
-2. `derecefilm/briefs/*.json` dosyalarından, tarihi bugün veya sonrası olan ve `derecefilm/metin/` altında aynı adlı dosyası OLMAYANları bul.
-3. Her biri için brief içindeki `sistem` kurallarına uy ve `istek` alanındaki JSON şemasına birebir uyan bir JSON yaz.
-   Çıktı dosyası: `derecefilm/metin/<aynı dosya adı>` (yalnızca JSON nesnesi; markdown çiti, açıklama yok).
-4. Yazarken YALNIZCA brief'teki verileri kullan. Verilmeyen oyuncu, ödül, gişe, sahne bilgisi uydurma. Spoiler verme. İtalik/markdown kullanma.
-   - Liste ve radar: `filmler[].id` değerleri brief'teki film `id`'leriyle birebir aynı olmalı.
-   - Quiz: doğru filmin adı soruda, açıklamada ve gönderi metninde GEÇMEMELİ.
-   - Karakter sınırlarına uy; uzun yazarsan doğrulama reddeder.
-5. Dosyaları doğrula: `python3 -c "import json,sys;[json.load(open(f)) for f in sys.argv[1:]]" derecefilm/metin/*.json`
-6. Yalnızca `derecefilm/metin/` altındaki yeni dosyaları commit'le ve `main` dalına push'la (commit mesajı: `derecefilm: haftalık metinler`). Başka dosyaya dokunma.
-   Push, GitHub Actions'taki görsel üretimini kendiliğinden başlatır.
-7. Brief yoksa ya da bir şey ters giderse hiçbir şey uydurma; neyin eksik olduğunu kısaca raporla.
+1. `alibal123/Ali` deposunu klonla: `git clone https://github.com/alibal123/Ali /tmp/derece-ali` (zaten varsa `git -C /tmp/derece-ali pull --rebase`).
+2. Klon başarılıysa `WEEKLY_TASK.md` dosyasını baştan sona oku ve önümüzdeki haftayı ona göre hazırla:
+   - Pazartesi ve çarşamba 18:00: karusel. Tasarım modülünü `tools/haftalik/` altına yaz, `tools/haftalik/gonderi.py` içindeki `MODULES` listesini o haftanın modülleriyle güncelle, "Gönderi görsellerini üret" iş akışını `script=tools/haftalik/gonderi.py` girdisiyle çalıştır, çıkan slaytları gözle kontrol et.
+   - Diğer günler: Reels. Mac'e ulaşamazsan Reels'leri yalnızca `plans/reels_queue.json` kuyruğuna yaz; film indirme, slayt gösterisi video yapma.
+   - `schedule.json` ve `history.json` kayıtlarını `WEEKLY_TASK.md`'deki biçimle ekle; tek commit at, `git pull --rebase` sonra push et.
+3. Bu (`otomasyon`) depoda hiçbir dosyayı değiştirme.
+4. `alibal123/Ali` klonlanamıyorsa hiçbir şey uydurma ve hiçbir şey yazma. Raporda tek cümleyle şunu söyle: "Bu rutin alibal123/Ali deposuna erişemiyor; rutine bu depo eklenmeli."
 
-Instagram'a paylaşım yapma, secret/token isteme veya yazma.
+## Değişmez kurallar
+- Derece Film hesabı iş veya kurgu DM'i atmaz. Logo kullanılır, Ali'nin fotoğrafı asla.
+- Spoiler, çıplaklık, ağır şiddet yok. Görsellerde ve videolarda Hintli kişilerin stok fotoğrafı veya görüntüsü kullanılmaz.
+- Hiçbir şeyi silme. Ücretli kredi harcama, satın alma yapma.
+- Gizli anahtarlara (IG_TOKEN vb.) dokunma; token, şifre veya API anahtarı isteme ya da yazma.
